@@ -1,0 +1,6 @@
+{
+  "name": "Aero 18 Launcher",
+  "description": "Battery-efficient iPhone 18 style Android launcher featuring an interactive Dynamic Island, customizable iOS 18 widgets, Control Center, Spotlight search, and App Library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

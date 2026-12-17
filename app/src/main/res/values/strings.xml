@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Aero 18</string>
+    <string name="search_placeholder">Search apps, widgets, math…</string>
+    <string name="dynamic_island_idle">Dynamic Island</string>
+    <string name="control_center_title">Control Center</string>
+    <string name="app_library_title">App Library</string>
+    <string name="customize_home">Customize</string>
+    <string name="add_widget">Add Widget</string>
+    <string name="done">Done</string>
+    <string name="eco_mode_active">Zero-Drain Eco Active</string>
+    <string name="set_default_launcher">Set as Default Home</string>
+    <string name="accessibility_service_description">Enables iPhone-style system navigation actions (Recents, Notification Shade, Quick Settings, and Lock Screen) only when tapped. Zero background scanning or battery drain.</string>
+</resources>
